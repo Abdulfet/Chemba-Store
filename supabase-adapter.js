@@ -1,4 +1,4 @@
-import { APP_CONFIG } from '../config/tabs.config.js';
+import { APP_CONFIG } from './tabs.config.js';
 
 const DEMO_STOCK = [
   { id: '11111111-1111-4111-8111-111111111101', sku: 'RB-12', name: 'ብረት 12mm (Rebar)', category: 'ብረታ ብረት', unit: 'በርጋ', quantity: 140, market_price: 980, availability_badge: 'in_stock' },

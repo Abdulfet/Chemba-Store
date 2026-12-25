@@ -72,6 +72,7 @@ html, body {
   overscroll-behavior-y: contain;
 }
 
+/* Privacy Blur for sensitive financial numbers */
 body.privacy-blur .sensitive-figure {
   filter: blur(6px);
   user-select: none;

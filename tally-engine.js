@@ -1,4 +1,4 @@
-import { APP_CONFIG, TAB_REGISTRY } from '../config/tabs.config.js';
+import { APP_CONFIG, TAB_REGISTRY } from './tabs.config.js';
 
 const DRAFT_STORAGE_KEY = 'wh_tally_draft_v1';
 

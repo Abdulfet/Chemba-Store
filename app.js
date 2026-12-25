@@ -1,4 +1,4 @@
-import { APP_CONFIG } from '../config/tabs.config.js';
+import { APP_CONFIG } from './tabs.config.js';
 import { DataAdapter } from './supabase-adapter.js';
 import { TallyEngine } from './tally-engine.js';
 

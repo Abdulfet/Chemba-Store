@@ -1,13 +1,13 @@
-const CACHE_NAME = 'wh-market-tally-v1';
+const CACHE_NAME = 'wh-market-tally-v2';
 const STATIC_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './src/styles/main.css',
-  './src/config/tabs.config.js',
-  './src/js/supabase-adapter.js',
-  './src/js/tally-engine.js',
-  './src/js/app.js'
+  './main.css',
+  './tabs.config.js',
+  './supabase-adapter.js',
+  './tally-engine.js',
+  './app.js'
 ];
 
 self.addEventListener('install', (event) => {
